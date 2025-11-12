@@ -1,0 +1,27 @@
+[
+  {
+    "name": "HTML",
+    "level": "Advanced",
+    "image": "imgaeweb/htmlimg.png "
+  },
+  {
+    "name": "CSS",
+    "level": "Advanced",
+    "image": "imgaeweb/cssimg.png "
+  },
+  {
+    "name": "JavaScript",
+    "level": "Advanced",
+    "image": "imgaeweb/javascriptimg.png"
+  },
+  {
+    "name": "Bootstrap",
+    "level": "Intermediate",
+    "image": "imgaeweb/bootstrapimg.png"
+  },
+  {
+    "name": "React",
+    "level": "Intermediate",
+    "image": "imgaeweb/raectimg.png"
+  }
+]
