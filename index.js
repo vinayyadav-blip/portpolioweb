@@ -4,7 +4,16 @@ const sidebar = document.getElementById("sidebar");
 toggle.addEventListener("click", () => {
   sidebar.classList.toggle("active");
 });
+ 
 
+  // sidebar toggle 
+const toggle2 = document.getElementById("menu-toggle2");
+const sidebar2 = document.getElementById("sidebar");
+
+toggle2.addEventListener("click", () => {
+  sidebar2.classList.toggle("active");
+});
+ 
 
 fetch('skills.json')
   .then(response => response.json())
